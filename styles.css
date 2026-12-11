@@ -1,0 +1,73 @@
+body {
+    background: url("Shatterdome.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: #f4e6c8;
+
+}
+
+.tf-navbar {
+    background: #1e3046;
+    border-bottom: 3px solid #c97b2c;
+    opacity: 50%;
+}
+.nav-link {color: #a67b17 !important;}
+.nav-link:hover {color: #ffb347 !important;}
+
+.tf-panel {
+    background: rgba(44, 30, 15, 0.93);
+    border: 3px solid #8d5a2b;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.55);
+}
+.creator-img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border: 4px solid #c97b2c;
+    border-radius: 15px;
+    background: #36270b;
+}
+.creator-desc {
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+h3 {color: #ffb347;}
+hr {
+    border-color: #8d5a2b;
+    opacity: 1;
+}
+
+.website-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+.website-links a {
+    background: #4a3220;
+    padding: 15px;
+    border: 2px solid #8d5a2b;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    color: #f4e6c8;
+    transition: 0.25s;
+}
+.website-links a:hover {
+    background: #b14920;
+    color: white;
+    transform: translateY(-3px);
+}
+.tf-footer {
+    margin-top: 60px;
+    background: #1e3046;
+    border-top: 3px solid #c97b2c;
+    padding: 18px;
+    color: #f4e6c8;
+    opacity: 50%;
+}
